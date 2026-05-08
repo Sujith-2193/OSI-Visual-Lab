@@ -253,19 +253,6 @@ Receiver Side Decapsulation
 
 ---
 
-# 🤝 Contributing
-
-Contributions are welcome.
-
-If you'd like to improve the project:
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit changes
-4. Push branch
-5. Open Pull Request
-
----
 
 # 👨‍💻 Author
 
@@ -282,15 +269,6 @@ This project is developed for educational and learning purposes.
 
 ---
 
-# ⭐ Support
-
-If you found this project useful:
-
-⭐ Star the repository  
-🍴 Fork the project  
-📢 Share with others
-
----
 
 
 ## 🚀 OSI Visual Lab
